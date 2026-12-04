@@ -52,10 +52,9 @@ address, and the StandRight project in PostHog discards IP addresses.
 at. The data is not used for advertising, not sold, and not shared with anyone
 except PostHog, which processes it on our behalf.
 
-**Turning it off:** Settings > About > Share anonymous usage. In the EU and
-EEA this is off until you switch it on (on the setup page or in Settings). In
-other countries it is on by default and you can switch it off at any time.
-When it is off, the app sends nothing.
+**Turning it off:** Settings > About > Share anonymous usage. It is on by
+default and you can switch it off at any time. In the EU and EEA the same
+switch is also shown on the setup page. When it is off, the app sends nothing.
 
 **Keeping and deleting:** events are kept for up to 1 year, then deleted.
 Events are anonymous, so we cannot pick out yours. Switching analytics off
