@@ -7,15 +7,16 @@ permalink: /privacy-policy/
 
 # StandRight — Privacy Policy
 
-**Effective date: 2026-12-04** (applies from app version 1.6.0)
+**Effective date: 2026-12-05** (applies from app version 1.6.1)
 
 StandRight ("the app") is a posture habit reminder app for Android,
 developed and published by Cip Blujdea (contact: cipblujdea95@gmail.com).
 This policy describes what data the app handles and where it goes. The short
 version: your check-ins, tilt history and settings stay on your phone. From
 version 1.6.0 the app sends anonymous usage events (which screens and buttons
-you use, never your posture answers) so we can see where the app is confusing.
-You can turn this off.
+you use, which settings you change, and daily counts of check-ins and glows,
+never your posture answers or angles) so we can see where the app is confusing
+and whether it helps. You can turn this off.
 
 ## What the app stores, and where
 
@@ -34,16 +35,23 @@ through the app. It uses Android's internet permission only for this.
 **What is sent:** the names of steps you reach (for example "intro page 2
 viewed", "notification permission tapped", "subscription screen shown", "trial
 button tapped", the result Google Play returns for a purchase sheet, "check-in
-answered"), with small details such as the page number, the plan you picked,
-how many seconds a step took and whether a permission is granted. Each event
+answered", "setting changed"), with small details such as the page number, the
+plan you picked, how many seconds a step took, whether a permission is granted,
+whether check-ins and the glow are on, and the new value of a setting you
+change (for example the check-in interval, glow angle or glow strength).
+
+From version 1.6.1 the app also sends, once a day, counts for the day before:
+how many check-ins appeared, were answered, timed out or were swiped away, and
+how many times the glow appeared and how many of those cleared because you
+lifted the phone. These are totals only. Each event
 also carries the app version, Android version, device model, a random ID
 created by the app (not linked to your name, email or Google account), and
 where the install came from as reported by Google Play (for example "Google
 Ads" or "Play Store search").
 
-**What is never sent:** your check-in answers (Upright or Slouched), tilt
-events or angles, your History, your schedule, your contacts, your location,
-your name or email, or anything you type.
+**What is never sent:** your check-in answers (Upright or Slouched), single
+tilt events, the angle your phone was at, your History, your active days and
+hours, your contacts, your location, your name or email, or anything you type.
 
 **IP addresses:** the app asks PostHog not to look up a location from your IP
 address, and the StandRight project in PostHog discards IP addresses.
