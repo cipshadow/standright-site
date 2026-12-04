@@ -1,18 +1,21 @@
 ---
 layout: default
 title: StandRight Privacy Policy – Android posture app
-description: Privacy policy for StandRight, a local-only Android posture reminder. Your check-ins stay on your phone.
+description: Privacy policy for StandRight, an Android posture reminder. Your check-ins stay on your phone; anonymous usage events can be turned off.
 permalink: /privacy-policy/
 ---
 
 # StandRight — Privacy Policy
 
-**Effective date: 2026-11-28**
+**Effective date: 2026-12-04** (applies from app version 1.6.0)
 
 StandRight ("the app") is a posture habit reminder app for Android,
 developed and published by Cip Blujdea (contact: cipblujdea95@gmail.com).
 This policy describes what data the app handles and where it goes. The short
-version: everything stays on your phone.
+version: your check-ins, tilt history and settings stay on your phone. From
+version 1.6.0 the app sends anonymous usage events (which screens and buttons
+you use, never your posture answers) so we can see where the app is confusing.
+You can turn this off.
 
 ## What the app stores, and where
 
@@ -22,12 +25,47 @@ stored only in a local database, a preferences file and a diagnostics log
 (described below) on your device. It is
 never uploaded, synced, or transmitted anywhere by the app.
 
-## What the app collects or shares
+## Anonymous usage analytics
 
-Nothing. The app has no user accounts, no sign-in, no advertising, no
-analytics, and no third-party SDKs that transmit data. It makes no network
-requests and does not have Android's internet permission. We (the developer)
-never see your data.
+From version 1.6.0, the app uses [PostHog](https://posthog.com/privacy), an
+analytics service, hosted in the EU, to count how people move
+through the app. It uses Android's internet permission only for this.
+
+**What is sent:** the names of steps you reach (for example "intro page 2
+viewed", "notification permission tapped", "subscription screen shown", "trial
+button tapped", the result Google Play returns for a purchase sheet, "check-in
+answered"), with small details such as the page number, the plan you picked,
+how many seconds a step took and whether a permission is granted. Each event
+also carries the app version, Android version, device model, a random ID
+created by the app (not linked to your name, email or Google account), and
+where the install came from as reported by Google Play (for example "Google
+Ads" or "Play Store search").
+
+**What is never sent:** your check-in answers (Upright or Slouched), tilt
+events or angles, your History, your schedule, your contacts, your location,
+your name or email, or anything you type.
+
+**IP addresses:** the app asks PostHog not to look up a location from your IP
+address, and the StandRight project in PostHog discards IP addresses.
+
+**Why:** to improve the app, for example to see which setup step people stop
+at. The data is not used for advertising, not sold, and not shared with anyone
+except PostHog, which processes it on our behalf.
+
+**Turning it off:** Settings > About > Share anonymous usage. In the EU and
+EEA this is off until you switch it on (on the setup page or in Settings). In
+other countries it is on by default and you can switch it off at any time.
+When it is off, the app sends nothing.
+
+**Keeping and deleting:** events are kept for up to 1 year, then deleted.
+Events are anonymous, so we cannot pick out yours. Switching analytics off
+stops anything new being sent, and uninstalling the app deletes the random ID.
+
+## What else the app collects or shares
+
+Nothing else. The app has no user accounts, no sign-in, no advertising and no
+other third-party SDKs that transmit data. We (the developer) never see your
+check-ins, tilt history or settings.
 
 ## Subscriptions and purchases
 
@@ -69,6 +107,7 @@ the app). You can exclude the app from backups in Android's settings.
 
 ## Permissions the app uses
 
+- **Internet** — only to send the anonymous usage events described above.
 - **Notifications** — to show posture reminders and the daily recap.
 - **Display over other apps** (optional) — for the brief on-screen tilt cue.
 - **Google Play billing** — to start and check your subscription through the

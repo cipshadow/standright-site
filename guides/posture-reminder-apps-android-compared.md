@@ -46,7 +46,7 @@ If the listing did not state a timer, an unlock, or a tilt, the trigger cell say
       <td>Unlock and tilt. The listing says "a check-in when you unlock, and again if you stay on the phone," and a "Phone tilt glow" that "measures the phone, not your body."</td>
       <td>No "Contains ads" label. The description says "no ads."</td>
       <td>No "In-app purchases" label.</td>
-      <td>As declared in <a href="https://play.google.com/store/apps/datasafety?id=dev.cip.standright&amp;hl=en&amp;gl=us">Data safety</a>: no data shared with third parties. No data collected. The page does not add an encryption line.</td>
+      <td>As declared in <a href="https://play.google.com/store/apps/datasafety?id=dev.cip.standright&amp;hl=en&amp;gl=us">Data safety</a>: no data shared with third parties. From version 1.6.0 it collects anonymous app interactions and a device ID for analytics, which you can switch off.</td>
       <td>10+</td>
       <td>Nov 24, 2026</td>
     </tr>
