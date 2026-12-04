@@ -50,7 +50,7 @@ Hours, a minimum gap, and a pause are how you keep the frequent cue and drop the
 
 [StandRight](/) runs this loop on Android, and the record stays on the phone. A check-in shows when you unlock, and again if you stay, inside the days and hours you set. You answer in the notification, one tap, Upright or Slouched. Swiping it away counts as "can't right now," not as a failure. One tap pauses the asking for an hour. Wind-down stops it in the last hour of the day.
 
-The calendar is those answers. It is your check-in history, not a measurement of how you sat. There is no account, no ads, and no internet permission.
+The calendar is those answers. It is your check-in history, not a measurement of how you sat. There is no account and no ads, and your answers stay on the phone.
 
 <!-- CHIP: add a first-hand line or a screenshot here. Delete this comment when you do. -->
 
