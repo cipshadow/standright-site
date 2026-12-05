@@ -21,6 +21,15 @@ The rule is narrow. Each cell is as the developer declares on Google Play, from 
 
 If the listing did not state a timer, an unlock, or a tilt, the trigger cell says so. Account requirements and permissions are left out. Download figures are the ranges printed on the listing, not exact install counts.
 
+## How the StandRight check-in looks
+
+<figure>
+  <img src="{{ '/assets/screens/05-unlock-check-in.webp' | relative_url }}" alt="StandRight’s setup screen previews a posture check-in with Upright and Slouched buttons" width="270" height="480" loading="lazy" style="max-width:100%;height:auto">
+  <figcaption>The in-app preview shows the question and the two answers you can tap when a check-in appears.</figcaption>
+</figure>
+
+[Get StandRight on Google Play](https://play.google.com/store/apps/details?id=dev.cip.standright&referrer=utm_source%3Dstandright_website%26utm_campaign%3Dandroid_comparison)
+
 <div class="table-scroll">
 <table>
   <caption>As the developer declares on Google Play. United States listing, English. Checked 26 November 2026.</caption>
