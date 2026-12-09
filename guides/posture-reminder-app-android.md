@@ -32,7 +32,7 @@ A table of what seven current Android listings declare, each cell taken from the
 
 ## StandRight, on those three
 
-[StandRight](/) asks when you unlock, and again if you stay on the phone. You answer Upright or Slouched with one tap in the notification. There is no account and no ads, and your check-in answers stay on the phone. From version 1.6.0 it sends anonymous usage events, which you can switch off; its Data safety section lists what it collects. The calendar is the check-ins you logged. The glow is the phone's angle.
+[StandRight](/) asks when you unlock, and again if you stay on the phone. You answer Upright or Slouched with one tap in the notification. There is no account and no ads, and your check-in answers stay on the phone. It sends usage events (never your answers), which you can switch off; its Data safety section lists what it collects. The calendar is the check-ins you logged. The glow is the phone's angle.
 
 <p><a href="https://play.google.com/store/apps/details?id=dev.cip.standright">Get StandRight on Google Play</a></p>
 

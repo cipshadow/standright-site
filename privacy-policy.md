@@ -1,13 +1,13 @@
 ---
 layout: default
 title: StandRight Privacy Policy – Android posture app
-description: Privacy policy for StandRight, an Android posture reminder. Your check-ins stay on your phone; anonymous usage events can be turned off.
+description: Privacy policy for StandRight, an Android posture reminder. Your check-ins stay on your phone; usage events can be turned off.
 permalink: /privacy-policy/
 ---
 
 # StandRight — Privacy Policy
 
-**Effective date: 2026-12-05** (applies from app version 1.6.1)
+**Effective date: 2026-12-09** (applies from app version 1.6.5)
 
 StandRight ("the app") is a posture habit reminder app for Android,
 developed and published by Cip Blujdea (contact: cipblujdea95@gmail.com).
@@ -16,7 +16,9 @@ version: your check-ins, tilt history and settings stay on your phone. From
 version 1.6.0 the app sends anonymous usage events (which screens and buttons
 you use, which settings you change, and daily counts of check-ins and glows,
 never your posture answers or angles) so we can see where the app is confusing
-and whether it helps. You can turn this off.
+and whether it helps. From version 1.6.5 it also uses Google Analytics for
+Firebase so that Google Ads can tell which ad installs were opened and used.
+One switch turns both off.
 
 ## What the app stores, and where
 
@@ -30,7 +32,8 @@ never uploaded, synced, or transmitted anywhere by the app.
 
 From version 1.6.0, the app uses [PostHog](https://posthog.com/privacy), an
 analytics service, hosted in the EU, to count how people move
-through the app. It uses Android's internet permission only for this.
+through the app. It uses Android's internet permission only for this and for Google Analytics
+for Firebase (below).
 
 **What is sent:** the names of steps you reach (for example "intro page 2
 viewed", "notification permission tapped", "subscription screen shown", "trial
@@ -57,21 +60,57 @@ hours, your contacts, your location, your name or email, or anything you type.
 address, and the StandRight project in PostHog discards IP addresses.
 
 **Why:** to improve the app, for example to see which setup step people stop
-at. The data is not used for advertising, not sold, and not shared with anyone
-except PostHog, which processes it on our behalf.
+at. PostHog data is not used for advertising, not sold, and not shared with
+anyone except PostHog, which processes it on our behalf.
 
-**Turning it off:** Settings > About > Share anonymous usage. It is on by
+## Google Analytics for Firebase (ad measurement)
+
+From version 1.6.5, the Play Store version of the app also uses
+[Google Analytics for Firebase](https://firebase.google.com/support/privacy),
+run by Google. We use it for one purpose: to tell Google Ads which installs that
+came from our ads were opened and used, so our ads reach people who use the app
+rather than people who download it by accident.
+
+**What is sent:** that the app was opened for the first time and later opened
+again, how long it was used, and a few steps: setup finished, subscription
+screen shown, trial button tapped, subscription started, check-in answered
+(only that one was answered, never the answer). Google's SDK also adds your
+phone's Android Advertising ID, an app-instance ID, the app version, device
+model, Android version, and an approximate location (country or region) that
+Google works out from your IP address, which it does not store. Google also
+records subscription purchases made in the app (product and price).
+
+**What is never sent to Google:** the same things listed above as never sent:
+your check-in answers, tilt events or angles, your History, your active days
+and hours, your name or email, or anything you type.
+
+**Advertising:** Google uses this data to measure and improve our Google Ads
+campaigns, under the
+[Google Ads Data Processing Terms](https://business.safety.google/adsprocessorterms/)
+and [Google's privacy policy](https://policies.google.com/privacy). We do not
+show ads in the app and do not sell your data. You can reset or delete your
+Advertising ID in Android's settings (Settings > Privacy > Ads, or Settings >
+Google > Ads), which stops it being linked to past activity.
+
+**Keeping:** Google Analytics keeps event-level data for 2 months, then
+deletes it.
+
+## Turning usage data off
+
+Settings > About > Share usage data. It is on by
 default and you can switch it off at any time. In the EU and EEA the same
-switch is also shown on the setup page. When it is off, the app sends nothing.
+switch is also shown on the setup page. When it is off, the app sends nothing
+to PostHog or to Google Analytics for Firebase.
 
-**Keeping and deleting:** events are kept for up to 1 year, then deleted.
-Events are anonymous, so we cannot pick out yours. Switching analytics off
+**Keeping and deleting:** PostHog events are kept for up to 1 year, then deleted.
+Events are anonymous, so we cannot pick out yours. Switching it off
 stops anything new being sent, and uninstalling the app deletes the random ID.
 
 ## What else the app collects or shares
 
-Nothing else. The app has no user accounts, no sign-in, no advertising and no
-other third-party SDKs that transmit data. We (the developer) never see your
+Nothing else. The app has no user accounts, no sign-in, shows no ads, and has
+no third-party SDKs that transmit data other than PostHog and Google Analytics
+for Firebase. We (the developer) never see your
 check-ins, tilt history or settings.
 
 ## Subscriptions and purchases
@@ -114,7 +153,9 @@ the app). You can exclude the app from backups in Android's settings.
 
 ## Permissions the app uses
 
-- **Internet** — only to send the anonymous usage events described above.
+- **Internet** — only to send the usage events described above.
+- **Advertising ID** — read by Google Analytics for Firebase, only for the ad
+  measurement described above, and only while usage data is switched on.
 - **Notifications** — to show posture reminders and the daily recap.
 - **Display over other apps** (optional) — for the brief on-screen tilt cue.
 - **Google Play billing** — to start and check your subscription through the
