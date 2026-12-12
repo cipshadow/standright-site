@@ -41,7 +41,9 @@ StandRight is a private posture habit on Android. When you unlock, one tap logs 
 
 <b>Tuned to real life.</b> Wind-down stops the check-ins in the last hour of your day. Swiping a check-in away counts as "can't right now", not a failure.
 
-<b>Private by design.</b> No account, no ads, no analytics, and no internet permission. Your data stays on your phone, apart from Android's own device backup, and you can export all of it as CSV.
+<b>Private by design.</b> No account and no ads. StandRight sends anonymous usage analytics, which you can switch off at any time in Settings. Your check-ins stay on your phone, apart from Android's own device backup, and you can export all of it as CSV.
+
+<b>Price.</b> StandRight is a subscription with a 7-day free trial, then EUR 34.79 a year or EUR 9.99 a month. Cancel any time in Google Play.
 
 StandRight is a habit tool, not a medical device. It doesn't diagnose, treat, or prevent any condition. If you have back or neck pain, talk to a healthcare professional.
 ```
