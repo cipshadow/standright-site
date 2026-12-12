@@ -6,3 +6,5 @@ theme: null
 exclude:
   - "*.zip"
   - .claude
+  - marketing_plan.md
+  - marketing_plan
