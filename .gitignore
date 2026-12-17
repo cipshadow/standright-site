@@ -14,3 +14,6 @@ CLAUDE.local.md
 *.key
 .cursor/
 NOTES.local.md
+
+# macOS Finder metadata
+.DS_Store
