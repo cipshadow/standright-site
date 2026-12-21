@@ -15,12 +15,12 @@
 <meta property="og:image" content="{{ '/assets/og/share-1200x630.png' | absolute_url }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="StandRight on Android: today's upright posture check-ins">
+<meta property="og:image:alt" content="StandRight on Android shows a soft glow as the phone tips back.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ page.title | default: site.title | escape }}">
 <meta name="twitter:description" content="{{ page.description | default: site.description | escape }}">
 <meta name="twitter:image" content="{{ '/assets/og/share-1200x630.png' | absolute_url }}">
-<meta name="twitter:image:alt" content="StandRight on Android: today's upright posture check-ins">
+<meta name="twitter:image:alt" content="StandRight on Android shows a soft glow as the phone tips back.">
 {% if page.url == '/' %}
 <script type="application/ld+json">
 {
@@ -34,11 +34,7 @@
   "image": {{ '/assets/og/share-1200x630.png' | absolute_url | jsonify }},
   "downloadUrl": "https://play.google.com/store/apps/details?id=dev.cip.standright",
   "installUrl": "https://play.google.com/store/apps/details?id=dev.cip.standright",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  }
+  "featureList": ["Phone tilt glow", "Interactive reading demo", "Optional posture check-ins", "Active hours"]
 }
 </script>
 {% endif %}
@@ -92,10 +88,9 @@
 </script>
 {% endif %}
 <link rel="icon" href="{{ '/assets/mark.svg' | relative_url }}" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
+  @font-face{font-family:Outfit;src:url("{{ '/assets/fonts/outfit.woff2' | relative_url }}") format("woff2");font-weight:100 900;font-display:swap}
+  @font-face{font-family:Figtree;src:url("{{ '/assets/fonts/figtree.woff2' | relative_url }}") format("woff2");font-weight:300 900;font-display:swap}
   :root{
     --canvas:#F6F1EA; --surface:#FFFDFA; --hairline:#E4D9C9;
     --ink:#2A231D; --ink2:#6B5D50; --leaf-ink:#3F6B34; --leaf:#8FBF7F; --leaf-soft:#E7F0E1;

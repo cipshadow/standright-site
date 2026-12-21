@@ -4,9 +4,11 @@ Landing page and privacy policy for the StandRight Android app. Served via
 GitHub Pages at https://standright.xyz/ (privacy policy at
 /privacy-policy/). The previous URL, https://cipshadow.github.io/standright-site/, redirects there once the custom domain is set.
 
-Screenshots in `assets/screens/` are 540×960 WebP copies of the framed Play
-store screenshots in the app repo (`docs/store/screenshots/`). Feature copy
-mirrors `docs/store/listing.md` there; update both together.
+The homepage uses two app captures for the tilted and upright comparison
+and four 540×960 WebP panels for the walkthrough. The matching Play assets
+and copy are in the app repo under `docs/store/1.8.1/`. The Google Play
+link includes a website install referrer. Fonts are served locally with
+licences under `assets/fonts/`.
 
 App source lives in a separate, private repository.
 

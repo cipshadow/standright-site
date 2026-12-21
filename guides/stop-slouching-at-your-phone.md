@@ -6,7 +6,7 @@ breadcrumb: Phone position
 description: Where to hold an Android phone, and what a tilt cue is measuring. The sensor reads the phone. A check-in is something you log yourself.
 permalink: /guides/stop-slouching-at-your-phone/
 guide: true
-updated: 2026-11-26
+updated: 2026-12-21
 date_published: 2026-11-24
 ---
 
@@ -22,13 +22,15 @@ A phone in your lap is a phone you look down at. A phone brought up, closer to w
 
 ## How far it is tipped
 
-The other part is the phone's angle. Flat, the screen faces the ceiling. Tipped back, the top of the phone comes toward you, which is how it sits when you hold it over you in bed. Less tip is the adjustment. You can also set an angle and let a cue mark when the phone passes it.
+Try holding the screen upright, then tip its top edge away from you so the screen faces up. Bring it upright again. Notice whether your back follows. Lifting the phone without changing its angle won’t clear a tilt cue.
 
 That cue, if it uses the phone's motion sensors, is reading the phone. Android's documentation says the gravity sensor provides a three dimensional vector indicating the direction and magnitude of gravity, typically used to determine the device's relative orientation in space ([Motion sensors](https://developer.android.com/guide/topics/sensors/sensors_motion)). The vector describes the device. It does not describe your body.
 
 ## What StandRight's glow is
 
-On [StandRight](/), past an angle you choose, a soft glow shows at the screen edges when the phone tips back. The [privacy policy](/privacy-policy/) says the gravity and accelerometer sensors are read on the phone for that, and that what gets stored is the tilt event: time, duration, and angle. The glow runs only for a short window after an unlock. The check-in beside it, upright or slouched, is still a tap you make.
+In [StandRight](/), tap **Try reading** to practise with a sample feed. The edges glow as soon as the phone tips past your chosen angle. Bring it upright to clear the glow.
+
+In other apps, the glow waits one second and follows your active hours, even on a long read. You can pause for an hour or turn on Wind-down. The [privacy policy](/privacy-policy/) explains how StandRight uses motion sensors and records phone tilts. Check-ins are optional. You choose Upright or Slouched yourself.
 
 The habit of answering that tap is in [Build a posture habit in a few seconds a day](/guides/posture-habit/). Why the unlock is the moment for it is in [Can I use unlocking my phone as a cue for a new habit?](/guides/phone-unlock-as-a-habit-cue/)
 
