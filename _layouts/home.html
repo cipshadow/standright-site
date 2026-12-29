@@ -9,7 +9,6 @@
   header nav{display:flex;gap:1.75rem}
   header nav a,footer a{text-decoration:none}
   header nav a:hover,footer a:hover{text-decoration:underline}
-  :focus-visible{outline:3px solid var(--leaf-ink);outline-offset:5px}
   .hero{display:grid;grid-template-columns:1.22fr 1fr;gap:5%;align-items:center;padding:clamp(36px,5vw,68px) 0}
   .pitch{max-width:33rem}
   .eyebrow{font-weight:650;font-size:.95rem;margin:0 0 1.15rem;color:var(--leaf-ink);display:flex;gap:10px;align-items:center}
@@ -17,6 +16,9 @@
   h1{font-size:clamp(3.35rem,5.75vw,4.75rem);letter-spacing:-.045em;line-height:1.015;margin:0;text-wrap:balance}
   h1 em{font-style:normal;color:var(--leaf-ink)}
   .lede{font-size:clamp(1.14rem,1.7vw,1.36rem);max-width:30rem;line-height:1.52;margin:1.45rem 0 1rem}
+  .promise{font-weight:650;margin:0 0 .45rem;color:var(--ink)}
+  .terms a{white-space:nowrap}
+  .terms strong{color:var(--ink);font-size:1.04rem}
   .terms{font-size:.96rem;line-height:1.5;margin:6px 0 0;max-width:26rem}
   .store-badge{display:inline-block;vertical-align:middle;border-radius:10px;margin-left:-13px}
   .store-badge img{display:block;max-width:100%;height:auto}
@@ -28,14 +30,26 @@
   .demo label:first-of-type{justify-self:end}
   .demo input:checked+label{background:var(--ink);color:var(--surface)}
   .demo input:focus-visible+label{outline:3px solid var(--leaf-ink);outline-offset:3px}
-  .device{grid-column:1/-1;grid-row:1;width:min(17rem,84%);border:4px solid var(--ink);border-radius:23px;background:var(--ink);overflow:hidden;box-shadow:0 12px 24px #4e322422}
-  .device img{display:block;width:100%;height:auto;aspect-ratio:1080/1990}
+  .demo .device{grid-column:1/-1;grid-row:1;width:min(17rem,84%)}
+  .device{box-sizing:content-box;width:min(14rem,81%);aspect-ratio:1080/1730;border:4px solid var(--ink);border-radius:22px;background:var(--ink);overflow:hidden;box-shadow:0 12px 24px #4e32241a}
+  .device img{display:block;width:100%;height:auto;transform:translateY(-3.33333%)}
   #tipped:checked~.device .up,#up:checked~.device .down{display:none}
-  .tour,.guides,.faq{border-top:1px solid var(--hairline);padding:clamp(34px,5vw,62px) 0}
+  .tour,.guides,.faq,.setup{border-top:1px solid var(--hairline);padding:clamp(34px,5vw,62px) 0}
   .landing h2{font-size:clamp(2rem,3.8vw,3rem);margin:0;letter-spacing:-.035em;line-height:1.1}
-  .tour p{max-width:42rem;margin:14px 0 32px;font-size:1.16rem}
-  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.4vw,20px)}
-  .shots img{width:100%;height:auto;display:block;border-radius:16px}
+  .tour p{max-width:42rem;text-wrap:pretty;margin:14px 0 32px;font-size:1.16rem}
+  .shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,3vw,2.4rem)}
+  .shots figure{margin:0}
+  .shots .device{margin:0 auto}
+  .shots figcaption{font-size:1.03rem;line-height:1.52;color:var(--ink2);max-width:18rem;margin:24px auto 0}
+  .shots strong{display:block;font:600 1.36rem/1.25 Outfit,sans-serif;color:var(--ink);margin-bottom:6px}
+  .setup{display:grid;grid-template-columns:36% 1fr;gap:5%;align-items:center}
+  .setup .device{justify-self:center}
+  .setup ol{margin:1.6rem 0 1.4rem;padding-left:1.3em;max-width:34rem}
+  .setup li{padding-left:.5em;line-height:1.5;margin:0 0 1em}
+  .setup li::marker{font:600 1.15rem Outfit,sans-serif;color:var(--leaf-ink)}
+  .setup strong{color:var(--ink)}
+  .install{display:inline-block;background:var(--leaf-ink);color:var(--surface);text-decoration:none;padding:12px 21px;border-radius:28px;line-height:1.3;font-weight:650;text-align:center}
+  .install:hover{background:#31542a}
   .faq,.guides{display:grid;grid-template-columns:36% 1fr;gap:5%}
   .faq details{border-bottom:1px solid var(--hairline)}
   .faq summary{font:600 1.22rem/1.35 Outfit,sans-serif;cursor:pointer;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:20px}
@@ -49,7 +63,6 @@
   footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:20px;border-top:1px solid var(--hairline)}
   @media(max-width:800px){
     .hero{grid-template-columns:1fr 1fr;gap:22px}
-    .shots{grid-template-columns:1fr 1fr}
     .demo label{padding:10px 12px}
   }
   @media(max-width:690px){
@@ -59,11 +72,25 @@
     h1{font-size:clamp(2.6rem,11.8vw,3.75rem)}
     .lede{margin:1rem 0 .5rem}.eyebrow{margin-bottom:14px}
     .demo{width:min(100%,25rem);justify-self:center;padding:20px 6px;gap:14px 4px}
-    .device{width:min(69%,16rem)}.demo label{font-size:.96rem}
+    .demo .device{width:min(69%,16rem)}.demo label{font-size:.96rem}
     .tour p{font-size:1.06rem;margin-bottom:22px}
-    .shots img{border-radius:10px}
+    .shots{grid-template-columns:1fr;gap:26px}
+    .shots figure{display:grid;grid-template-columns:min(38%,9rem) minmax(0,1fr);align-items:center;gap:6%}
+    .shots .device{width:calc(100% - 6px);border-width:3px;border-radius:14px}
+    .shots figcaption{margin:0;font-size:1rem}
+    .shots strong{font-size:1.23rem}
+    .setup{grid-template-columns:1fr;gap:24px}
+    .setup .device{width:min(56%,12rem)}
+    .setup ol{margin:1.1rem 0}
+    .faq summary{font-size:1.12rem;gap:12px}
   }
-  @media(max-width:390px){header nav a:first-child{display:none}}
+  @media(max-width:390px){
+    .wrap.wide{padding-inline:16px}
+    header nav{gap:12px} header nav a{font-size:.9rem}
+    .demo label{padding-inline:11px}
+    .install{padding-inline:15px}
+  }
+  @media(max-width:340px){header nav a:first-child{display:none}}
 </style>
 </head>
 <body>
@@ -71,7 +98,7 @@
     <a class="skip" href="#headline">Skip to content</a>
     <header>
       <a href="{{ '/' | relative_url }}"><img src="{{ '/assets/mark.svg' | relative_url }}" alt=""><span class="name">StandRight</span></a>
-      <nav aria-label="Main"><a href="#demo">Try it</a><a href="{{ '/guides/' | relative_url }}">Guides</a></nav>
+      <nav aria-label="Main"><a href="#demo">See it</a><a href="{{ '/guides/' | relative_url }}">Guides</a></nav>
     </header>
     {{ content }}
     <footer><span>No account or in-app ads.</span><a href="{{ '/privacy-policy/' | relative_url }}">Privacy policy</a></footer>

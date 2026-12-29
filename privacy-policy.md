@@ -1,184 +1,87 @@
 ---
 layout: default
-title: StandRight Privacy Policy – Android posture app
-description: Privacy policy for StandRight, an Android posture reminder. Your check-ins stay on your phone; usage events can be turned off.
+title: StandRight privacy policy – Android
+description: How StandRight handles phone tilt history, usage sharing, backups and Google Play purchases. Includes information for older versions.
 permalink: /privacy-policy/
+updated: 2026-12-29
 ---
 
-# StandRight — Privacy Policy
+# StandRight privacy policy
 
-**Effective date: 2026-12-09** (applies from app version 1.6.5)
+{% include updated.html %}
 
-StandRight ("the app") is a posture habit reminder app for Android,
-developed and published by Cip Blujdea (contact: cipblujdea95@gmail.com).
-This policy describes what data the app handles and where it goes. The short
-version: your check-ins, tilt history and settings stay on your phone. From
-version 1.6.0 the app sends anonymous usage events (which screens and buttons
-you use, which settings you change, and daily counts of check-ins and glows,
-never your posture answers or angles) so we can see where the app is confusing
-and whether it helps. From version 1.6.5 it also uses Google Analytics for
-Firebase so that Google Ads can tell which ad installs were opened and used.
-One switch turns both off.
+StandRight is an Android app developed and published by Cip Blujdea, who is responsible for how the app handles your information. Contact [cipblujdea95@gmail.com](mailto:cipblujdea95@gmail.com) with privacy questions or requests.
 
-## What the app stores, and where
+This page describes **StandRight 2.0**. If your app still offers check-in questions or a subscription for new users, see [earlier versions](#earlier-versions). You can find your version in Settings.
 
-The app records your posture check-in answers, timed-out and dismissed
-reminders, tilt ("straight-up mode") events, and your settings. All of this is
-stored only in a local database, a preferences file and a diagnostics log
-(described below) on your device. It is
-never uploaded, synced, or transmitted anywhere by the app.
+StandRight uses your phone’s motion sensor to respond to its angle. It cannot see you, measure your body or read what’s on your screen. There is no StandRight account and there are no in-app ads. We don’t sell your data.
 
-## Anonymous usage analytics
+## Your choices
 
-From version 1.6.0, the app uses [PostHog](https://posthog.com/privacy), an
-analytics service, hosted in the EU, to count how people move
-through the app. It uses Android's internet permission only for this and for Google Analytics
-for Firebase (below).
+- **Usage sharing is on by default.** To switch it off, open StandRight’s **Settings**, find **Privacy** and turn off **Share usage data**. This does not affect the glow or your access. A previous opt-out carries over when you update.
+- **Delete history** in the same section removes saved phone tilts, earlier check-in answers and cached history exports. It keeps settings, access, purchase status and free-period dates. It doesn’t recall copies you have already shared or erase earlier analytics or Google Play records.
+- To stop the glow, switch it off in Settings. You can also revoke **Display over other apps** in Android.
 
-**What is sent:** the names of steps you reach (for example "intro page 2
-viewed", "notification permission tapped", "subscription screen shown", "trial
-button tapped", the result Google Play returns for a purchase sheet, "check-in
-answered", "setting changed"), with small details such as the page number, the
-plan you picked, how many seconds a step took, whether a permission is granted,
-whether check-ins and the glow are on, and the new value of a setting you
-change (for example the check-in interval, glow angle or glow strength).
+## What stays on your device
 
-From version 1.6.1 the app also sends, once a day, counts for the day before:
-how many check-ins appeared, were answered, timed out or were swiped away, and
-how many times the glow appeared and how many of those cleared because you
-lifted the phone. These are totals only. Each event
-also carries the app version, Android version, device model, a random ID
-created by the app (not linked to your name, email or Google account), and
-where the install came from as reported by Google Play (for example "Google
-Ads" or "Play Store search").
+The app processes motion readings on your phone. During everyday use, it listens while your screen is unlocked and the glow is active. The lesson also uses phone movement. History can include the time and duration of a tilt, its maximum angle and whether the phone returned upright. If you used an earlier version, History can still contain answers and dismissed or missed check-ins. Version 2.0 asks no new check-in questions.
 
-**What is never sent:** your check-in answers (Upright or Slouched), single
-tilt events, the angle your phone was at, your History, your active days and
-hours, your contacts, your location, your name or email, or anything you type.
+StandRight stores your preferences, active hours, free-period dates, access and renewal status, pending purchase state and local records of which usage milestones have occurred. A separate local record helps prevent duplicate purchase confirmations. There is no StandRight server that syncs your History.
 
-**IP addresses:** the app asks PostHog not to look up a location from your IP
-address, and the StandRight project in PostHog discards IP addresses.
+Android’s cloud backup or device transfer may include the main history database, settings, access information, sharing preference and local milestone flags. Your Android backup settings control this. Version 2.0 excludes the separate checkout record, diagnostics, cached exports, analytics service identifiers and queued analytics data from its backup rules. A backup may omit recent changes.
 
-**Why:** to improve the app, for example to see which setup step people stop
-at. PostHog data is not used for advertising, not sold, and not shared with
-anyone except PostHog, which processes it on our behalf.
+## Optional usage analytics
 
-## Google Analytics for Firebase (ad measurement)
+We use [PostHog’s EU service](https://posthog.com/privacy) to understand where people stop during setup, whether the light works, how people use it and whether purchase or restore steps fail. With sharing on, the app sends limited events over the internet.
 
-From version 1.6.5, the Play Store version of the app also uses
-[Google Analytics for Firebase](https://firebase.google.com/support/privacy),
-run by Google. We use it for one purpose: to tell Google Ads which installs that
-came from our ads were opened and used, so our ads reach people who use the app
-rather than people who download it by accident.
+- Steps reached in the lesson, permission results, the test glow, activation, pausing, disabling the glow and service errors.
+- Whether the app drew the glow in another app and recorded an upright return. The app can report reaching one, three and seven separate dates of use, the end of the free period and a later return. It does not send a list of the dates in History.
+- Whether this is a new installation, an upgrade or an existing subscriber, whether an offer or a purchasable price appeared, and checkout, access and restore outcomes.
+- The install channel reported through Google Play. For recognised links, the app can send the source, medium and campaign. Version 2.0 does not forward the raw referral URL or ad click IDs.
 
-**What is sent:** that the app was opened for the first time and later opened
-again, how long it was used, and a few steps: setup finished, subscription
-screen shown, trial button tapped, subscription started, check-in answered
-(only that one was answered, never the answer). Google's SDK also adds your
-phone's Android Advertising ID, an app-instance ID, the app version, device
-model, Android version, and an approximate location (country or region) that
-Google works out from your IP address, which it does not store. Google also
-records subscription purchases made in the app (product and price).
+Events carry timestamps, a pseudonymous installation ID and standard app and device information, such as the app and Android versions, device model and test-device indicators. The ID lets us relate events from one installation. We don’t link it to a name, email or Google account. The app asks PostHog to disable location lookup from IP addresses. We discard IP addresses in the StandRight PostHog project. Session recording is off.
 
-**What is never sent to Google:** the same things listed above as never sent:
-your check-in answers, tilt events or angles, your History, your active days
-and hours, your name or email, or anything you type.
+StandRight does not send PostHog your History, raw sensor readings, measured angles, earlier answers, screen contents, the identity of the app you’re using, contacts, typed text, payment details, order numbers or purchase tokens. PostHog processes events on our behalf. We don’t use PostHog data for advertising.
 
-**Advertising:** Google uses this data to measure and improve our Google Ads
-campaigns, under the
-[Google Ads Data Processing Terms](https://business.safety.google/adsprocessorterms/)
-and [Google's privacy policy](https://policies.google.com/privacy). We do not
-show ads in the app and do not sell your data. You can reset or delete your
-Advertising ID in Android's settings (Settings > Privacy > Ads, or Settings >
-Google > Ads), which stops it being linked to past activity.
+Switching sharing off stops new usage events. The app still marks milestones locally so it won’t send events from that period if you turn sharing on later. We retain PostHog events for up to one year. Because the installation ID is separate from your contact details, we may be unable to find particular events from your email address alone. Please contact us about access or deletion requests.
 
-**Keeping:** Google Analytics keeps event-level data for 2 months, then
-deletes it.
+## Google Play purchases
 
-## Turning usage data off
+New users of version 2.0 can try the glow for seven consecutive days from the moment they confirm the test. This free period runs locally. No payment details are required and no charge is made automatically. You may then choose a one-time purchase for lifetime access where available.
 
-Settings > About > Share usage data. It is on by
-default and you can switch it off at any time. In the EU and EEA the same
-switch is also shown on the setup page. When it is off, the app sends nothing
-to PostHog or to Google Analytics for Firebase.
+[Google Play](https://policies.google.com/privacy) processes payments and handles orders, refunds, and subscriptions from earlier versions. StandRight uses Play Billing to check access, complete purchases and restore them. Google provides the developer with order records such as an order ID, product, price and country for sales reporting and support. StandRight does not receive your card or bank details. These processes are separate from optional analytics.
 
-**Keeping and deleting:** PostHog events are kept for up to 1 year, then deleted.
-Events are anonymous, so we cannot pick out yours. Switching it off
-stops anything new being sent, and uninstalling the app deletes the random ID.
+Existing subscriptions and trials keep their Google Play terms. Updating or uninstalling the app doesn’t cancel a subscription. [Manage or cancel it in Google Play](https://play.google.com/store/account/subscriptions?sku=standright_premium&package=dev.cip.standright).
 
-## What else the app collects or shares
+## Exports and diagnostics
 
-Nothing else. The app has no user accounts, no sign-in, shows no ads, and has
-no third-party SDKs that transmit data other than PostHog and Google Analytics
-for Firebase. We (the developer) never see your
-check-ins, tilt history or settings.
+You can export History as a CSV from the History screen. The app also keeps a limited diagnostic log on your device to help investigate problems. It records timing and glow status, such as when a cue appeared, the screen locked or the service paused. If you use the optional missed-tap Quick Settings tile, the log records when you marked the problem. It doesn’t capture the contents of other apps. Older entries are removed automatically as the log fills.
 
-## Subscriptions and purchases
+Choose **Share diagnostic log** under **Settings → Help** to share a copy. Both CSV and diagnostic exports open the Android share sheet. You choose the recipient. The app does not send these files automatically. If you send the developer a diagnostic log, we use it only to investigate and fix the problem.
 
-StandRight is a subscription with a free trial. Purchases, trials,
-renewals and cancellations are handled entirely by Google Play, under
-[Google's privacy policy](https://policies.google.com/privacy). The app asks
-the Google Play Store app on your phone whether your subscription is active;
-it does not see or store your payment details. Google gives the developer the
-order records it provides to every Play developer (such as order ID, product,
-price and country) for sales reporting; the developer never receives your card
-or bank details.
-Manage or cancel your subscription in the Google Play Store app.
+## Android access
 
-## CSV export
+- **Display over other apps** lets StandRight draw two strips of light at the sides of the screen. Some apps block these overlays.
+- **Motion sensors** provide the gravity or accelerometer readings used to estimate phone angle on the device.
+- **Foreground service, notifications and startup** let the user-enabled glow work outside StandRight and resume after a restart. Android may show a running status with a pause control. There are no scheduled posture reminders or daily recaps in 2.0.
+- **Internet and network state** support optional analytics. **Google Play Billing** handles purchase and access checks.
 
-The History screen lets you export your data as CSV files. Export uses the
-Android share sheet: your data goes only to the app or destination you choose
-in that moment. Nothing is exported without your explicit action.
+## Earlier versions
 
-## Diagnostics log
+The previous policy took effect on 9 December 2026 for version 1.6.5. The following information remains relevant to people using 1.x.
 
-To help troubleshoot the on-screen cue, the app keeps a small diagnostics log
-on your device. It records timestamps of reminders, when the on-screen cue
-appears and disappears, the app's on/off decisions for straight-up mode (for
-example screen locked or unlocked, inside active hours, snoozed), and any
-"missed tap" marks you make from the Quick Settings tile. It contains no
-names, contacts, location, or content from other apps. The log is capped in
-size and older entries are deleted automatically.
+Older versions can show timed reminders, check-in questions and recaps with notification permission. They keep answers, reminder outcomes, tilt history, settings and a limited diagnostic log on the device, subject to Android backup. Exported files and diagnostics go to the recipient you choose. To share the log in those versions, see **Settings → About → Send diagnostics**.
 
-The log never leaves your phone unless you choose Settings > About > Send
-diagnostics, which opens the Android share sheet so you pick where it goes.
-If you send it to the developer, it is used only to fix bugs.
+From 1.6.0, PostHog usage sharing can include screens and buttons used, permissions, time spent on a step, changed settings such as the tilt threshold or check-in interval, plan choices, purchase results, installation source and whether a check-in was answered. From 1.6.1, the app can also send counts for the previous day, such as check-ins seen, answered or dismissed, tilt events, glows and returns to upright. These reports do not include the answers themselves, individual tilt angles or the contents of History.
 
-## Device backups
+From 1.6.5, older Play builds also used [Google Analytics for Firebase](https://firebase.google.com/support/privacy) for Google Ads measurement. This included first and later opens, time spent, setup, subscription steps, purchases and whether a check-in was answered. Google’s SDK could include an app-instance ID, Advertising ID, device and app information, product and price, and an approximate region derived from IP. Google Analytics retains event-level data for two months. See [Google’s privacy policy](https://policies.google.com/privacy) and the [Google Ads Data Processing Terms](https://business.safety.google/adsprocessorterms/). You can reset or delete your Advertising ID in Android’s settings.
 
-Android may include the app's local data in your device's own cloud backup or
-device-to-device transfer (a feature of your Google account and device, not of
-the app). You can exclude the app from backups in Android's settings.
+Use **Settings → About → Share usage data** in those versions to turn off both analytics services. Sharing was on by default. In some versions, the switch also appeared during setup in the EU and EEA. **Version 2.0 no longer uses Firebase Analytics or requests the Android Advertising ID permission.**
 
-## Permissions the app uses
+## Age and purpose
 
-- **Internet** — only to send the usage events described above.
-- **Advertising ID** — read by Google Analytics for Firebase, only for the ad
-  measurement described above, and only while usage data is switched on.
-- **Notifications** — to show posture reminders and the daily recap.
-- **Display over other apps** (optional) — for the brief on-screen tilt cue.
-- **Google Play billing** — to start and check your subscription through the
-  Play Store app on your phone.
-- **Gravity/accelerometer sensor** — read on-device, screen-on only, to detect
-  when the phone is tilted back. Sensor readings are processed locally and only
-  tilt events (time, duration, angle) are stored.
+StandRight is intended for adults aged 18 and over. It is a habit tool. It is not a medical device and does not diagnose, treat, cure or prevent any condition. For medical advice, speak to a qualified healthcare professional.
 
-## Children
+## Changes and contact
 
-The app is not directed at children and is intended for users 18 and over.
-
-## Not medical advice
-
-StandRight is a habit-building reminder tool, not a medical device. It does
-not diagnose, treat, or prevent any condition.
-
-## Changes to this policy
-
-If a future version of the app changes what data is handled (for example,
-adding crash reporting), this policy will be updated before that version ships,
-with a new effective date.
-
-## Contact
-
-Questions about this policy: cipblujdea95@gmail.com
+If a future version changes how the app handles data, we will update this policy before that version ships and include the new effective date. For questions or requests about your data, email [cipblujdea95@gmail.com](mailto:cipblujdea95@gmail.com).

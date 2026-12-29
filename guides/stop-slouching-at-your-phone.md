@@ -3,10 +3,10 @@ layout: default
 title: How to stop slouching at your phone – StandRight
 headline: How to stop slouching at your phone
 breadcrumb: Phone position
-description: Where to hold an Android phone, and what a tilt cue is measuring. The sensor reads the phone. A check-in is something you log yourself.
+description: Try two ways of moving your phone and see which one clears the red glow while you read.
 permalink: /guides/stop-slouching-at-your-phone/
 guide: true
-updated: 2026-12-21
+updated: 2026-12-29
 date_published: 2026-11-24
 ---
 
@@ -14,26 +14,25 @@ date_published: 2026-11-24
 
 {% include updated.html %}
 
-Build it as a private habit: a check-in you answer, stored on the phone. The search is about slouching at the phone. The only thing this page is about is the phone itself. How high it is, and how far it is tipped.
+Try this the next time you find yourself leaning over your phone. Pause on one line of text and notice where the screen is. Can you bring the words closer to eye level while keeping your arms comfortable?
 
-## How high
+## Try two movements
 
-A phone in your lap is a phone you look down at. A phone brought up, closer to where your eyes already are, is a phone you look across at. That is the change. If holding it there is tiring, prop the phone on a table or a cushion. The prop is for the phone.
+1. **Raise the phone.** Keep the screen at the same angle and move the whole phone higher. You may find it easier to look ahead. The tilt reading stays about the same.
+2. **Turn the screen upright.** Keep the bottom of the phone in place and bring the top edge towards you. This changes the angle, even if your hands stay at the same height.
 
-## How far it is tipped
+Try resting your elbows on a table or supporting the phone on a stand. Choose a position that feels comfortable.
 
-Try holding the screen upright, then tip its top edge away from you so the screen faces up. Bring it upright again. Notice whether your back follows. Lifting the phone without changing its angle won’t clear a tilt cue.
+## What the red glow tells you
 
-That cue, if it uses the phone's motion sensors, is reading the phone. Android's documentation says the gravity sensor provides a three dimensional vector indicating the direction and magnitude of gravity, typically used to determine the device's relative orientation in space ([Motion sensors](https://developer.android.com/guide/topics/sensors/sensors_motion)). The vector describes the device. It does not describe your body.
+[StandRight](/) shows a red glow on both sides of the screen when your phone tips back past your chosen angle for a second. Bring the screen upright to clear it. Take that moment to notice how you’re sitting. You might already be comfortable.
 
-## What StandRight's glow is
+Android’s [motion sensors](https://developer.android.com/guide/topics/sensors/sensors_motion) let an app estimate how the device is tilted. A phone propped upright on a table can give exactly the same reading whether you’re sitting tall or leaning over it. Only you know how your neck and back feel.
 
-In [StandRight](/), tap **Try reading** to practise with a sample feed. The edges glow as soon as the phone tips past your chosen angle. Bring it upright to clear the glow.
+## Try it while you read
 
-In other apps, the glow waits one second and follows your active hours, even on a long read. You can pause for an hour or turn on Wind-down. The [privacy policy](/privacy-policy/) explains how StandRight uses motion sensors and records phone tilts. Check-ins are optional. You choose Upright or Slouched yourself.
+Open **How it works** in StandRight to practise the movement. To see the glow over a book or a feed, allow **Display over other apps**, run the three-second test and confirm you saw it. You can set the angle and brightness in Settings.
 
-The habit of answering that tap is in [Build a posture habit in a few seconds a day](/guides/posture-habit/). Why the unlock is the moment for it is in [Can I use unlocking my phone as a cue for a new habit?](/guides/phone-unlock-as-a-habit-cue/)
+If the light appears more often than you want, choose a larger angle. For a break, tap **Pause for 1 hour** on Home. See [how to choose a cue you’ll use](/guides/posture-habit/).
 
-<p><a href="https://play.google.com/store/apps/details?id=dev.cip.standright">Get StandRight on Google Play</a></p>
-
-<p class="fine"><small>StandRight is a habit-building check-in tool, not a medical device. It doesn't diagnose, treat, or prevent any condition. If you have back or neck pain, talk to a healthcare professional.</small></p>
+{% include guide-footer.html %}

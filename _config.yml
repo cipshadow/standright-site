@@ -1,5 +1,5 @@
 title: StandRight
-description: A soft glow follows your phone’s tilt as you scroll. Try the demo on Android.
+description: StandRight for Android lights up the screen edges when your phone tilts back. Try seven days free and pay once to keep it.
 url: https://standright.xyz
 baseurl: ""
 theme: null
@@ -8,3 +8,17 @@ exclude:
   - .claude
   - marketing_plan.md
   - marketing_plan
+  - README.md
+  - assets/play
+  - assets/og/share-1200x630.png
+  - assets/screens/01-home.webp
+  - assets/screens/01-tilt-demo.webp
+  - assets/screens/02-history.webp
+  - assets/screens/02-upright-demo.webp
+  - assets/screens/03-feed-181.webp
+  - assets/screens/03-phone-tilt-glow.webp
+  - assets/screens/04-angle-181.webp
+  - assets/screens/04-settings.webp
+  - assets/screens/05-hours-181.webp
+  - assets/screens/05-unlock-check-in.webp
+  - assets/screens/06-controls-181.webp

@@ -1,38 +1,41 @@
 ---
 layout: default
-title: "Posture reminder apps for Android, compared by their Play listings – StandRight"
-headline: "Posture reminder apps for Android, compared by their Play listings"
+title: "Android posture apps compared – StandRight"
+headline: "Android posture apps compared"
 breadcrumb: Play listings compared
-description: What seven Android posture-reminder listings declare on Google Play. Trigger, ads, purchases, Data safety, downloads, and last updated. No ranking of results.
+description: Compare the red glow in StandRight 2.0 with timers and phone angle cues in six other Android apps. See what each developer reported on Google Play.
 permalink: /guides/posture-reminder-apps-android-compared/
 guide: true
 wide: true
-updated: 2026-11-26
+updated: 2026-12-29
 date_published: 2026-11-26
 ---
 
-# Posture reminder apps for Android, compared by their Play listings
+# Android posture apps compared
 
 {% include updated.html %}
 
-This page is for a private habit: a check-in you answer yourself, and a listing you can read before you install. It was written by the maker of StandRight, listed on Google Play as ChipChopInc. StandRight is one row. It is held to the same rule as the others.
+Would you prefer a nudge every half hour or a light when your phone tips back? The answer changes which app is a good fit. We make StandRight, so we describe our current app separately. The table preserves a dated snapshot of six other developers’ listings.
 
-The rule is narrow. Each cell is as the developer declares on Google Play, from the United States listing in English, checked on 26 November 2026. The "best for" line only restates the trigger that listing describes. It is not a ranking, and it is not a statement about how well any app works. Health claims in the listings are left out.
+## StandRight 2.0
 
-If the listing did not state a timer, an unlock, or a tilt, the trigger cell says so. Account requirements and permissions are left out. Download figures are the ranges printed on the listing, not exact install counts.
+Tilt the top of your phone away from you while you read. After a second past the angle you set, both sides of the screen glow red. Bring the screen upright and the glow fades. You can try the two positions [on the homepage](/#demo).
 
-## How the StandRight check-in looks
+There are no timed reminders or check-in questions in 2.0. The glow needs a motion sensor and Android’s **Display over other apps** permission. Your phone’s angle can give you a cue to check how you’re sitting. It can’t measure your posture.
 
-<figure>
-  <img src="{{ '/assets/screens/05-unlock-check-in.webp' | relative_url }}" alt="StandRight’s setup screen previews a posture check-in with Upright and Slouched buttons" width="270" height="480" loading="lazy" style="max-width:100%;height:auto">
-  <figcaption>The in-app preview shows the question and the two answers you can tap when a check-in appears.</figcaption>
-</figure>
+For new users, seven consecutive days start when you confirm the test glow. After that, the glow pauses unless you buy lifetime access with one payment through Google Play. There is no automatic charge. Existing subscriptions retain their renewal terms. See [access and pricing](/#pricing).
 
-[Get StandRight on Google Play](https://play.google.com/store/apps/details?id=dev.cip.standright&referrer=utm_source%3Dstandright_website%26utm_campaign%3Dandroid_comparison)
+There are no in-app ads. You can turn off usage sharing in Settings under Privacy. Check the [privacy policy](/privacy-policy/) and the [Google Play Data safety page](https://play.google.com/store/apps/datasafety?id=dev.cip.standright).
 
-<div class="table-scroll">
+## Six other Android apps
+
+We checked the US Google Play listings in English on **26 November 2026**. Each row reflects the developer’s description on that date. Download figures are ranges. We haven’t tested the apps’ effectiveness. Follow the links to check for changes before you install.
+
+<p class="fine">Scroll sideways to compare the trigger, ads, purchases, data practices and downloads.</p>
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="Comparison of six Google Play listings. Scroll sideways to see every column.">
 <table>
-  <caption>As the developer declares on Google Play. United States listing, English. Checked 26 November 2026.</caption>
+  <caption>US Google Play listings in English, checked 26 November 2026.</caption>
   <thead>
     <tr>
       <th scope="col">App</th>
@@ -45,20 +48,6 @@ If the listing did not state a timer, an unlock, or a tilt, the trigger cell say
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <th scope="row">
-        <a href="https://play.google.com/store/apps/details?id=dev.cip.standright&amp;hl=en&amp;gl=us">StandRight: Posture Reminder</a>
-        <div class="dev">ChipChopInc</div>
-        <code>dev.cip.standright</code>
-        <p class="bestfor">Best for an unlock check-in you answer yourself, as the listing describes it.</p>
-      </th>
-      <td>Unlock and tilt. The listing says "a check-in when you unlock, and again if you stay on the phone," and a "Phone tilt glow" that "measures the phone, not your body."</td>
-      <td>No "Contains ads" label. The description says "no ads."</td>
-      <td>No "In-app purchases" label.</td>
-      <td>As declared in <a href="https://play.google.com/store/apps/datasafety?id=dev.cip.standright&amp;hl=en&amp;gl=us">Data safety</a>: no data shared with third parties. From version 1.6.0 it collects anonymous app interactions and a device ID for analytics, which you can switch off.</td>
-      <td>10+</td>
-      <td>Nov 24, 2026</td>
-    </tr>
     <tr>
       <th scope="row">
         <a href="https://play.google.com/store/apps/details?id=com.puntogris.posture&amp;hl=en&amp;gl=us">Posture Reminder</a>
@@ -147,10 +136,10 @@ If the listing did not state a timer, an unlock, or a tilt, the trigger cell say
 </table>
 </div>
 
-"Contains ads" and "In-app purchases" refer to those labels on the listing. Where the description also states ads, or states that there are none, that sentence is quoted above. Prices inside in-app purchases were not printed as a badge on the pages checked, so they are not included. Download ranges and the "Updated on" dates are the strings on the listing.
+“Contains ads” and “In-app purchases” are labels from Google Play. The listings we checked did not show a single purchase price we could compare across apps. An omitted feature means the listing didn’t specify it.
 
-The longer note on how to read a listing is [Posture reminder apps for Android: what to look for](/guides/posture-reminder-app-android/).
+Read [what to look for in a posture app](/guides/posture-reminder-app-android/) for a closer look at each kind of cue.
 
 If a listing has changed, or a cell is wrong, write to <a href="mailto:cipblujdea95@gmail.com">cipblujdea95@gmail.com</a>.
 
-<p class="fine"><small>StandRight is a habit-building check-in tool, not a medical device. It doesn't diagnose, treat, or prevent any condition. If you have back or neck pain, talk to a healthcare professional.</small></p>
+{% include guide-footer.html %}

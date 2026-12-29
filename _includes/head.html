@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title | default: site.title }}</title>
-<meta name="description" content="{{ page.description | default: site.description }}">
+<title>{{ page.title | default: site.title | escape }}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
 {% if page.noindex %}
 <meta name="robots" content="noindex">
 {% endif %}
@@ -11,16 +11,16 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:site_name" content="{{ site.title | escape }}">
-<meta property="og:locale" content="en_US">
-<meta property="og:image" content="{{ '/assets/og/share-1200x630.png' | absolute_url }}">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="{{ '/assets/og/standright-2-share.png' | absolute_url }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="StandRight on Android shows a soft glow as the phone tips back.">
+<meta property="og:image:alt" content="StandRight’s tilt lesson shows a red glow on both sides of the screen.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ page.title | default: site.title | escape }}">
 <meta name="twitter:description" content="{{ page.description | default: site.description | escape }}">
-<meta name="twitter:image" content="{{ '/assets/og/share-1200x630.png' | absolute_url }}">
-<meta name="twitter:image:alt" content="StandRight on Android shows a soft glow as the phone tips back.">
+<meta name="twitter:image" content="{{ '/assets/og/standright-2-share.png' | absolute_url }}">
+<meta name="twitter:image:alt" content="StandRight’s tilt lesson shows a red glow on both sides of the screen.">
 {% if page.url == '/' %}
 <script type="application/ld+json">
 {
@@ -31,10 +31,10 @@
   "applicationCategory": "HealthApplication",
   "description": {{ page.description | default: site.description | jsonify }},
   "url": {{ '/' | absolute_url | jsonify }},
-  "image": {{ '/assets/og/share-1200x630.png' | absolute_url | jsonify }},
+  "image": {{ '/assets/og/standright-2-share.png' | absolute_url | jsonify }},
   "downloadUrl": "https://play.google.com/store/apps/details?id=dev.cip.standright",
   "installUrl": "https://play.google.com/store/apps/details?id=dev.cip.standright",
-  "featureList": ["Phone tilt glow", "Interactive reading demo", "Optional posture check-ins", "Active hours"]
+  "featureList": ["Red screen edges in other apps", "Interactive phone tilt lesson", "Adjustable angle and brightness", "Active days and hours", "Local tilt history"]
 }
 </script>
 {% endif %}
@@ -96,6 +96,9 @@
     --ink:#2A231D; --ink2:#6B5D50; --leaf-ink:#3F6B34; --leaf:#8FBF7F; --leaf-soft:#E7F0E1;
   }
   *{box-sizing:border-box}
+  html{scroll-padding-top:18px}
+  main{overflow-wrap:anywhere}
+  :focus-visible{outline:3px solid var(--leaf-ink);outline-offset:4px}
   body{
     margin:0; background:var(--canvas); color:var(--ink);
     font-family:Figtree,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;

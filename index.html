@@ -1,81 +1,99 @@
 ---
 layout: home
-title: StandRight · Posture reminder for Android
-description: See a soft glow when your phone tips back. Try the scrolling demo before choosing a plan, then set the angle, glow strength and active hours that suit you.
+title: StandRight · A quiet posture cue for Android
+description: Tilt your phone too far back while you scroll and the edges glow red. Bring it upright and they fade. Try 7 days free, then pay once to keep it.
 permalink: /
 ---
 
 <main class="landing">
   <section class="hero" aria-labelledby="headline">
     <div class="pitch">
-      <p class="eyebrow">Posture reminder for Android</p>
-      <h1 id="headline">Catch yourself slouching <em>while you scroll.</em></h1>
-      <p class="lede">Your phone tips back. Your back tends to follow. A soft glow around the screen reminds you to sit up. Bring the screen upright and the glow fades.</p>
-      <a class="store-badge" href="https://play.google.com/store/apps/details?id=dev.cip.standright&amp;referrer=utm_source%3Dstandright.xyz%26utm_medium%3Dwebsite%26utm_campaign%3Dglow_181">
+      <p class="eyebrow">StandRight for Android</p>
+      <h1 id="headline">A quiet cue to <em>sit up.</em></h1>
+      <p class="lede">Tilt your phone too far back while you scroll and both sides of the screen glow red. Turn it upright and the glow fades.</p>
+      <p class="promise">No timed reminders. No check-ins.</p>
+      <a class="store-badge" href="{% include play-url.html %}">
         <img src="{{ '/assets/google-play-badge.png' | relative_url }}" width="207" height="80" alt="Get StandRight on Google Play">
       </a>
-      <p class="terms">Try the demo before you subscribe. Daily use requires a plan for new users. Google Play shows your local price and any eligible trial.</p>
+      <p class="terms"><strong>7 days free. Pay once to keep it.</strong><br>No card to start. No automatic charge. <a href="#pricing">How it works</a></p>
     </div>
-    <fieldset class="demo">
-      <legend>Compare the two phone angles</legend>
+    <fieldset class="demo" id="demo">
+      <legend>Compare the two phone angles in the StandRight lesson</legend>
       <input type="radio" name="angle" id="tipped" checked>
       <label for="tipped">Tilted back</label>
       <input type="radio" name="angle" id="up">
       <label for="up">Upright</label>
       <div class="device">
-        <img class="down" src="{{ '/assets/screens/01-tilt-demo.webp' | relative_url }}" alt="StandRight shows a warm edge glow when the phone tips back." width="756" height="1393" fetchpriority="high">
-        <img class="up" src="{{ '/assets/screens/02-upright-demo.webp' | relative_url }}" alt="The glow clears when the phone returns upright." width="756" height="1393">
+        <img class="down" src="{{ '/assets/screens/2/glow.webp' | relative_url }}" alt="In the lesson, the figure leans over the tilted phone and red edges appear." width="1080" height="1920" fetchpriority="high">
+        <img class="up" src="{{ '/assets/screens/2/upright.webp' | relative_url }}" alt="The figure sits up with the phone upright and the red edges disappear." width="1080" height="1920">
       </div>
     </fieldset>
   </section>
-  <section class="tour" id="demo" aria-labelledby="demo-heading">
-    <h2 id="demo-heading">Try it on your phone</h2>
-    <p>Open StandRight and tap <strong>Try reading</strong>. Scroll through the sample feed. Tip the top of your phone away, then bring it upright. Notice how your back follows.</p>
+  <section class="tour" aria-labelledby="tour-heading">
+    <h2 id="tour-heading">Keep reading. Watch the edges.</h2>
+    <p>StandRight senses the angle of your phone while you use other apps. Only you can tell how you’re sitting.</p>
     <div class="shots">
-      <img src="{{ '/assets/screens/03-feed-181.webp' | relative_url }}" width="540" height="960" alt="Try the glow in a sample feed before subscribing." loading="lazy">
-      <img src="{{ '/assets/screens/04-angle-181.webp' | relative_url }}" width="540" height="960" alt="Set your phone angle and pick one of five glow strengths." loading="lazy">
-      <img src="{{ '/assets/screens/05-hours-181.webp' | relative_url }}" width="540" height="960" alt="Choose active days, hours and wind-down." loading="lazy">
-      <img src="{{ '/assets/screens/06-controls-181.webp' | relative_url }}" width="540" height="960" alt="Turn check-ins and the glow on separately or pause for an hour." loading="lazy">
+      <figure>
+        <div class="device"><img src="{{ '/assets/screens/2/lake-red.webp' | relative_url }}" alt="A sailboat in another Android app with a red glow down both edges." width="1080" height="1920" loading="lazy"></div>
+        <figcaption><strong>Tilt back</strong>Tip the top of your phone away from you. Hold it past your chosen angle for one second. The sides glow red.</figcaption>
+      </figure>
+      <figure>
+        <div class="device"><img src="{{ '/assets/screens/2/lake-clear.webp' | relative_url }}" alt="The same sailboat with clear edges once the phone is upright." width="1080" height="1920" loading="lazy"></div>
+        <figcaption><strong>Turn it upright</strong>Bring the top back towards you. Raising the phone without turning it won’t clear the glow.</figcaption>
+      </figure>
+      <figure>
+        <div class="device"><img src="{{ '/assets/screens/2/settings.webp' | relative_url }}" alt="StandRight Settings with an angle slider and five brightness levels." width="1080" height="1920" loading="lazy"></div>
+        <figcaption><strong>Find your angle</strong>Start at 25° from upright. Adjust the angle, brightness and active hours, or pause for an hour.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="setup" aria-labelledby="setup-heading">
+    <div class="device"><img src="{{ '/assets/screens/2/test-red.webp' | relative_url }}" alt="StandRight’s three-second test points to both red edges." width="1080" height="1920" loading="lazy"></div>
+    <div>
+      <h2 id="setup-heading">See it before you start.</h2>
+      <ol>
+        <li>Try tilting your phone in the lesson, or tap <strong>Show me instead</strong> to watch.</li>
+        <li>Allow <strong>Display over other apps</strong> in Android. This lets StandRight draw the edges while you read. It can’t read your screen.</li>
+        <li>Tap <strong>Show the red glow</strong> for a three-second test. When you see both sides light up, tap <strong>Yes, I saw it</strong> to start your free week.</li>
+      </ol>
+      <a class="install" href="{% include play-url.html %}">Get StandRight on Google Play</a>
     </div>
   </section>
   <section class="faq" aria-labelledby="faq-heading">
-    <h2 id="faq-heading">When you’re scrolling</h2>
+    <h2 id="faq-heading">Using StandRight</h2>
     <div>
-      <details open>
-        <summary>Will it work in other apps?</summary>
-        <p>Yes. After choosing a plan, allow <strong>Display over other apps</strong>. You can keep reading and tapping through the glow. StandRight uses your phone’s motion sensor to read its angle. Only you can tell how you’re sitting.</p>
+      <details id="pricing" open>
+        <summary>What happens after seven days?</summary>
+        <p>Once you confirm the test glow, you have seven consecutive days, even if you pause or don’t use the app. Then the glow pauses. Open StandRight to see the local Google Play price for lifetime access where available. You pay only if you choose to buy it. The lesson, History and Settings stay available either way.</p>
       </details>
       <details>
-        <summary>When does the glow appear?</summary>
-        <p>In the demo it appears right away. In everyday use, hold your phone past your chosen angle for one second. The starting angle is 25° from upright. The glow pauses when you turn the phone sideways.</p>
+        <summary>What if I already have access?</summary>
+        <p>Earlier permanent access stays in place. To recover a purchase on a new phone, use the same Google Play account and tap <strong>Restore purchase</strong> in Settings.</p>
+        <p>If you started a subscription or trial in an older version, your Google Play terms still apply. Updating the app won’t cancel a renewal or convert it to lifetime access. <a href="https://play.google.com/store/account/subscriptions?sku=standright_premium&amp;package=dev.cip.standright">Manage or cancel in Google Play</a>.</p>
       </details>
       <details>
-        <summary>What if I read for a long time?</summary>
-        <p>The glow follows your active days and hours for as long as your phone is unlocked. Pause it for an hour, or turn on Wind-down to silence the glow in your last active hour.</p>
+        <summary>Will it send reminders?</summary>
+        <p>StandRight 2.0 has no timed reminders or check-in questions. Android may show a running status with a pause control. You can still find earlier check-in answers in History.</p>
       </details>
       <details>
-        <summary>Do I have to answer check-ins?</summary>
-        <p>No. You can use the glow on its own. If you like a prompt, allow notifications and tap Upright or Slouched right in the notification. Choose the gap between check-ins and see your answers and phone tilts in History.</p>
+        <summary>What if I can’t see the glow?</summary>
+        <p>Use a phone with a motion sensor. Check that the glow is on, the screen is unlocked in portrait, and you’re within your active hours. Wind-down keeps the last hour quiet. Some apps hide overlays. Try the test again in Settings. If a protected control ignores a tap near the edge, turn your phone upright to clear the glow, then try the tap again.</p>
       </details>
       <details>
-        <summary>What’s included before I subscribe?</summary>
-        <p>Try the tilt demo, scroll the sample feed and adjust the glow without signing up. For daily use, new users choose a monthly or yearly subscription. Google Play shows any eligible trial and renewal terms before you confirm. Manage or cancel there.</p>
-      </details>
-      <details>
-        <summary>What happens to my data?</summary>
-        <p>Your check-in answers and History stay on your phone, subject to Android backup settings. You can export your History as a CSV. To manage app analytics, open Settings, then Share usage data under About. See the <a href="{{ '/privacy-policy/' | relative_url }}">privacy policy</a> for details.</p>
+        <summary>What does StandRight record?</summary>
+        <p>History shows phone tilts and returns to upright. It stays on your device, subject to your Android backup choices. You can export or delete it. To turn off usage analytics, open Settings and switch off <strong>Share usage data</strong> under Privacy. Read the <a href="{{ '/privacy-policy/' | relative_url }}">privacy policy</a>.</p>
       </details>
     </div>
   </section>
   <section class="guides" aria-labelledby="guides-heading">
-  <h2 id="guides-heading">Guides</h2>
-  <ul>
-    <li><a href="{{ '/guides/stop-slouching-at-your-phone/' | relative_url }}">How to stop slouching at your phone</a></li>
-    <li><a href="{{ '/guides/posture-habit/' | relative_url }}">Build a posture habit in a few seconds a day</a></li>
-    <li><a href="{{ '/guides/phone-unlock-as-a-habit-cue/' | relative_url }}">Can I use unlocking my phone as a cue for a new habit?</a></li>
-    <li><a href="{{ '/guides/posture-reminder-app-android/' | relative_url }}">Posture reminder apps for Android: what to look for</a></li>
-    <li><a href="{{ '/guides/posture-reminder-apps-android-compared/' | relative_url }}">Posture reminder apps for Android, compared</a></li>
-  </ul>
-</section>
-  <p class="fine">StandRight is a habit-building tool. It does not diagnose, treat or prevent any condition.</p>
+    <h2 id="guides-heading">Guides</h2>
+    <ul>
+      <li><a href="{{ '/guides/stop-slouching-at-your-phone/' | relative_url }}">How to stop slouching at your phone</a></li>
+      <li><a href="{{ '/guides/posture-habit/' | relative_url }}">Build a posture habit in a few seconds a day</a></li>
+      <li><a href="{{ '/guides/phone-unlock-as-a-habit-cue/' | relative_url }}">Can I use unlocking my phone as a cue for a new habit?</a></li>
+      <li><a href="{{ '/guides/posture-reminder-app-android/' | relative_url }}">Choosing a posture reminder app for Android</a></li>
+      <li><a href="{{ '/guides/posture-reminder-apps-android-compared/' | relative_url }}">Android posture apps compared</a></li>
+    </ul>
+  </section>
+  <p class="fine">StandRight is a habit tool. It is not a medical device and cannot diagnose, treat, cure or prevent any condition. Speak to a healthcare professional for medical advice.</p>
 </main>
