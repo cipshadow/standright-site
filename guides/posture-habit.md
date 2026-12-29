@@ -3,10 +3,10 @@ layout: default
 title: Build a posture habit in a few seconds a day – StandRight
 headline: Build a posture habit in a few seconds a day
 breadcrumb: Posture habit
-description: A private Android posture habit is a cue you already meet and one answer you log yourself. The record stays on the phone.
+description: Choose a moment in your reading routine to check how you are holding your phone. Try it without logging anything.
 permalink: /guides/posture-habit/
 guide: true
-updated: 2026-11-26
+updated: 2026-12-29
 date_published: 2026-11-24
 ---
 
@@ -14,30 +14,28 @@ date_published: 2026-11-24
 
 {% include updated.html %}
 
-A posture habit on Android can stay private. You answer a check-in yourself, and the answers stay on the phone. Remembering to "sit up" all day is a goal. A habit is a cue you already meet, one small answer, and a record of what you answered.
+Choose one moment you recognise. For example, “When I open my book on the train, I’ll bring the screen upright and check how I’m sitting.”
 
-## A situation, not a clock
+## Make the first step easy
 
-[Lally, van Jaarsveld, Potts, and Wardle (2010)](https://doi.org/10.1002/ejsp.674) asked 96 volunteers to repeat a new eating, drinking, or activity behavior in the same situation each day for 84 days. They chose situations rather than clock times as the cue, because a situation can prompt the action while a time has to be watched for. The paper is about those everyday behaviors. It is not a result about phones, and it is not a forecast that a check-in app will make anything automatic.
+Open the book. Bring the top of your phone towards you until the screen is upright. Give yourself a moment to settle into a comfortable position, then carry on reading. You can do the whole thing before you turn a page.
 
-Use it for the cue. Pick a moment that already happens, and keep the action small enough to do when that moment arrives. Unlocking the phone is one such moment. How often it actually happens is in [Can I use unlocking my phone as a cue for a new habit?](/guides/phone-unlock-as-a-habit-cue/) This page stays with the shape of the habit.
+If you usually lean in much later, try a different cue. The start of a new chapter or the moment the screen tips back may be more useful to you.
 
-## One answer, and it is yours
+## Why use the same moment?
 
-The action is one tap: upright, or slouched. That tap is a report you make. It is not a reading of your body. "Slouched" is a line in the log. It is not a score, and it is not a miss you are supposed to outgrow.
+[Lally and colleagues (2010)](https://doi.org/10.1002/ejsp.674) asked volunteers to repeat an everyday behaviour in the same situation over 12 weeks. They studied activities such as eating and drinking. The study didn’t test StandRight or phone posture. The idea you can borrow is to link one action to a familiar situation.
 
-## The record is the log
+## When the phone tips back
 
-A calendar of your own check-ins shows what you tapped, over weeks. It does not show a measurement of how you sat. A day with no answers is a day with no answers.
+[StandRight](/) can give you a visual cue while you read on Android. If the screen tilts back far enough, its edges glow red. Bring the screen upright and the glow fades. There’s nothing to answer or log.
 
-## Hours
+You can choose the days and hours when the glow is active. If you like reading in bed with your phone angled back, you could finish your active hours before bedtime.
 
-The cue should be absent when you do not want it. Choose the days and the hours, leave a gap between checks, and keep the last part of the day quiet. A pause you can start with one tap belongs with those settings.
+## Did it help?
 
-## On StandRight
+After a few reading sessions, ask yourself whether the cue helped you notice a moment you would have missed. History shows phone tilts and returns to upright. It can’t tell you how you sat or whether you felt better.
 
-[StandRight](/) is this loop on Android. The check-in arrives when you unlock, you answer in the notification, the schedule is yours, and the four-week calendar is the check-ins you logged. There is no account. Where you hold the phone is a different question, in [How to stop slouching at your phone](/guides/stop-slouching-at-your-phone/). What to read on a listing before you install one is in [Posture reminder apps for Android: what to look for](/guides/posture-reminder-app-android/).
+You can also try using [the moment you unlock your phone](/guides/phone-unlock-as-a-habit-cue/) as your own cue.
 
-<p><a href="https://play.google.com/store/apps/details?id=dev.cip.standright">Get StandRight on Google Play</a></p>
-
-<p class="fine"><small>StandRight is a habit-building check-in tool, not a medical device. It doesn't diagnose, treat, or prevent any condition. If you have back or neck pain, talk to a healthcare professional.</small></p>
+{% include guide-footer.html %}

@@ -1,18 +1,9 @@
-# standright-site
+# StandRight website
 
-Landing page and privacy policy for the StandRight Android app. Served via
-GitHub Pages at https://standright.xyz/ (privacy policy at
-/privacy-policy/). The previous URL, https://cipshadow.github.io/standright-site/, redirects there once the custom domain is set.
+GitHub Pages serves [standright.xyz](https://standright.xyz/) from the root of `main`. The app, Play listing and video channel are maintained separately. Check the Pages deployment and the rendered site after a merge, including [the policy linked by Android](https://standright.xyz/privacy-policy/).
 
-The homepage uses two app captures for the tilted and upright comparison
-and four 540×960 WebP panels for the walkthrough. The matching Play assets
-and copy are in the app repo under `docs/store/1.8.1/`. The Google Play
-link includes a website install referrer. Fonts are served locally with
-licences under `assets/fonts/`.
+The 2.0 homepage compares two captures of the tilt lesson and two of the real glow over a separate Android sample reader. The images in `assets/screens/2/` are lossless WebP captures from the Android preview running on an emulator. CSS frames the app area without the system bars. The website doesn’t need sensor access. Fonts and licences are local in `assets/fonts/`. Older marketing art is excluded from publication.
 
-App source lives in a separate, private repository.
+All visible install links use `_includes/play-url.html`. The website campaign tag intentionally stays `glow_181`. The 2.0 app recognises the combination of source, medium and campaign. Changing a tag without matching app support loses attribution.
 
-Every push to `main` triggers the "pages build and deployment" run under the
-Actions tab. If the live site looks older than `main`, check that run first: on
-2026-10-05 it was cancelled before it started, and the site kept serving the
-previous build until the next push.
+For a new offer or release, check the homepage, share image, structured data, guide index, five guides, version-specific privacy information and sitemap dates together. Keep the comparison’s third-party observation date separate from its editing date. Check the old plan and the new purchase wording independently.
